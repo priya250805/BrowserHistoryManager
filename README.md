@@ -54,7 +54,7 @@ BrowserHistoryManager/
 ```
 ## Project Demo
 
-### Terminal Output
+### Visiting urls
 
 ![Terminal Output](asserts/visit-url.png)
 
