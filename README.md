@@ -52,7 +52,17 @@ BrowserHistoryManager/
 │── README.md
 │── .gitignore
 ```
+## Project Demo
 
+### Terminal Output
+
+![Terminal Output](asserts/visit-url.png)
+
+## Browser History
+
+![History](asserts/back-forward.png)
+
+---
 ## Author
 
 Priya Wandhekar
